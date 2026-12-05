@@ -1,0 +1,13 @@
+[versions]
+kotlin = "2.5.0"
+vanniktech = "0.37.0"
+okio = "3.16.4"
+junit = "4.13.2"
+
+[libraries]
+okio = { module = "com.squareup.okio:okio", version.ref = "okio" }
+junit = { module = "junit:junit", version.ref = "junit" }
+
+[plugins]
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+vanniktech-maven-publish = { id = "com.vanniktech.maven.publish", version.ref = "vanniktech" }
