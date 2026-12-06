@@ -1,7 +1,7 @@
 [versions]
 kotlin = "2.5.0"
 vanniktech = "0.37.0"
-okio = "3.16.4"
+okio = "3.18.2"
 junit = "4.13.2"
 
 [libraries]
